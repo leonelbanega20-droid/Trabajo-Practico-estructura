@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicios</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+        }
+        .tabs {
+            display: flex;
+            gap: 8px;
+            flex-wrap: wrap;
+            margin-bottom: 20px;
+        }
+        .tabs button {
+            padding: 10px 16px;
+            border: 1px solid #333;
+            background: #fff;
+            cursor: pointer;
+            transition: background 0.2s;
+        }
+        .tabs button.active,
+        .tabs button:hover {
+            background: #333;
+            color: #fff;
+        }
+        .tab-panel {
+            display: none;
+            border: 1px solid #ddd;
+            padding: 16px;
+            border-radius: 6px;
+            background: #fafafa;
+        }
+        .tab-panel.active {
+            display: block;
+        }
+        .output {
+            margin-top: 20px;
+            border: 1px solid #ccc;
+            padding: 16px;
+            background: #fff;
+            border-radius: 6px;
+            min-height: 40px;
+            white-space: pre-wrap;
+        }
+    </style>
+    <script src="prueba.js" defer></script>
+</head>
+<body>
+    <h1>Ejercicios de JavaScript</h1>
+    <div class="tabs" role="tablist">
+        <button type="button" data-tab="1" class="active">Ejercicio 1</button>
+        <button type="button" data-tab="2">Ejercicio 2</button>
+        <button type="button" data-tab="3">Ejercicio 3</button>
+        <button type="button" data-tab="4">Ejercicio 4</button>
+        <button type="button" data-tab="5">Ejercicio 5</button>
+        <button type="button" data-tab="6">Ejercicio 6</button>
+    </div>
+
+    <div id="tab-1" class="tab-panel active">
+        <h2>Ejercicio 1: if simple</h2>
+        <p>Verifica si una persona es mayor de edad.</p>
+        <button type="button" id="run-1">Ejecutar Ejercicio 1</button>
+    </div>
+    <div id="tab-2" class="tab-panel">
+        <h2>Ejercicio 2: if...else</h2>
+        <p>Comprueba si una nota aprueba o desaprueba.</p>
+        <button type="button" id="run-2">Ejecutar Ejercicio 2</button>
+    </div>
+    <div id="tab-3" class="tab-panel">
+        <h2>Ejercicio 3: if anidado</h2>
+        <p>Valida usuario y contraseña.</p>
+        <button type="button" id="run-3">Ejecutar Ejercicio 3</button>
+    </div>
+    <div id="tab-4" class="tab-panel">
+        <h2>Ejercicio 4: Operador ternario</h2>
+        <p>Determina si un número es par o impar.</p>
+        <button type="button" id="run-4">Ejecutar Ejercicio 4</button>
+    </div>
+    <div id="tab-5" class="tab-panel">
+        <h2>Ejercicio 5: switch case</h2>
+        <p>Imprime el día de la semana según un número.</p>
+        <button type="button" id="run-5">Ejecutar Ejercicio 5</button>
+    </div>
+    <div id="tab-6" class="tab-panel">
+        <h2>Ejercicio 6: Booleanos</h2>
+        <p>Crea un valor booleano a partir de una comparación de edad.</p>
+        <button type="button" id="run-6">Ejecutar Ejercicio 6</button>
+    </div>
+
+    <div class="output" id="resultado">Haz clic en un ejercicio para ver el resultado aquí.</div>
+</body>
+</html>
